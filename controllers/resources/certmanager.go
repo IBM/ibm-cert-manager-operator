@@ -60,7 +60,7 @@ spec:
   imageRegistry: icr.io/cpopen/cpfs
   license:
     accept: false
-  version: 4.2.27
+  version: 4.2.28
 status:
   certManagerConfigStatus: ''
 `

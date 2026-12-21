@@ -43,7 +43,7 @@ tasks:
           cd "$WORKSPACE/$(load_repo app-repo path)"
           export DOCKER_REGISTRY="$(get_env DOCKER_REGISTRY)"
           export DOCKER_USER="$(get_env DOCKER_USER)"
-          export DOCKER_PASS="$(get_env DOCKER_PASS)"
+          export DOCKER_PASS="$(get_secret DOCKER_PASS)"
           export BUILD_LOCALLY="$(get_env BUILD_LOCALLY)"
           echo "Installing Go dependencies"
           yum install -y -q golang
